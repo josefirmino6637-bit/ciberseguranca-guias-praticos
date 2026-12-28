@@ -10,7 +10,7 @@
 
 | Se o problema é... | Abra este guia |
 |---|---|
-| Mensagem estranha pedindo dinheiro, senha ou código | [Reconhecer golpe e phishing](reconhecer-golpe-phishing.md) |
+| Mensagem estranha pedindo dinheiro, senha ou código | [Reconhecer golpe e phishing](reconhecer-golpe-phishing.md) · [Simulação do golpe](simulacao-golpe.md) |
 | Senha fraca ou conta invadida | [Senhas fortes e 2FA](senhas-fortes-e-2fa.md) |
 | Computador/celular lento, propaganda abrindo sozinha | [Vírus: o que fazer](virus-o-que-fazer.md) |
 | Wi-Fi de casa ou da empresa | [Wi-Fi seguro](wifi-seguro.md) |
